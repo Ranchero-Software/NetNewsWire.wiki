@@ -10,7 +10,7 @@ And — to make things much, much worse — iCloud applies throttling, slowing 
 
 When that happens, that sync can take an exceptionally long time. An hour is not unheard-off, and we’ve heard of at least one case that took about half a day.
 
-iCloud syncing is otherwise great for our users: it doesn’t cost extra (is thought of as free); it keeps private data such as subscription lists stored with Apple rather than with another third party (is thought of as private). It is fast all the rest of the time.
+iCloud syncing is otherwise great for our users: it doesn’t cost extra (free-ish); it keeps private data such as subscription lists stored with Apple rather than with another third party (private-ish). It is fast all the rest of the time.
 
 And it helps further our goal of getting more people using RSS readers — a free-ish, private-ish system that doesn’t require yet another account reduces friction for NetNewsWire users.
 
