@@ -30,7 +30,7 @@ One argument says that iCloud syncing is so good that we should keep it as-is an
 
 Users could be made aware that iCloud syncing has this drawback. This could be done in the setup screen in the app. It could be done in our Help site. We could have a page to link people to every time this issue comes up — a page that explains what’s going on, and why, and how to recover.
 
-In other words: iCloud sync is good and beneficial for our users that we have to find a way to live with this.
+In other words: iCloud sync is *so* good and beneficial for our users that we have to find a way to live with this.
 
 ### Migration
 
